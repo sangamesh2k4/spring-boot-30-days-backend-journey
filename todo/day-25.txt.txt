@@ -1,0 +1,51 @@
+📅 Day: Day 25
+📆 Date: 26-01-2026
+⏰ Time: 3–4 Hours
+
+MAIN GOAL:
+Implement Redis as a centralized security layer
+for JWT authentication, logout hardening, and
+rate limiting at API Gateway level.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why JWT logout is impossible without state
+☑ Learned how Redis solves JWT revocation
+☑ Understood token blacklisting strategy
+☑ Learned rate limiting with Redis
+☑ Understood gateway-level security enforcement
+
+CODING:
+☑ Integrated Redis with Spring Boot
+☑ Configured Spring Cloud API Gateway
+☑ Implemented JWT validation filter
+☑ Implemented Redis-backed rate limiter
+☑ Implemented token blacklist service
+☑ Implemented secure logout endpoint
+☑ Added TTL-based token cleanup
+
+TESTING:
+☑ Login returns access + refresh token
+☑ Valid token accesses protected APIs
+☑ Missing token returns 401
+☑ Invalid token returns 401
+☑ Logged-out token returns 401
+☑ Rate limit returns 429
+☑ Redis keys verified
+
+SECURITY & ARCHITECTURE:
+☑ Centralized authentication at gateway
+☑ Stateless services preserved
+☑ No DB hits per request
+☑ Redis used as shared security memory
+☑ Logout works instantly system-wide
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Security stable
+☑ Gateway hardened
+☑ Redis working correctly
+☑ Ready for production-level features
+--------------------------------------

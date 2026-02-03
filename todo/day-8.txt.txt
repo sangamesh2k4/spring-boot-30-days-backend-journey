@@ -1,0 +1,60 @@
+📅 Day: 8
+📆 Date:30-12-2025
+🗓️ Weekday: Tuesday
+⏰ Time: 2:00 PM – 5:00 PM
+
+--------------------------------------------------
+
+🎯 MAIN GOAL:
+Introduce Service layer and implement Dependency Injection.
+
+--------------------------------------------------
+
+📘 TASK BREAKDOWN
+
+🔹 Learning:
+☑ Understood layered architecture
+☑ Understood why Service layer exists
+☑ Understood Separation of Concerns
+☑ Understood Dependency Injection
+
+--------------------------------------------------
+
+🔹 Coding:
+☑ Service package created
+☑ Service class created with @Service
+☑ Business logic moved to Service
+☑ Service injected using constructor
+☑ Controller cleaned
+☑ Application runs successfully
+
+--------------------------------------------------
+
+🔹 Notes:
+☑ Notes written for Service layer
+☑ Architecture diagram noted
+☑ DI flow noted
+
+--------------------------------------------------
+
+🧠 SELF-TEST (Without Notes):
+☑ Can explain why controllers should be thin
+☑ Can explain constructor injection
+☑ Can explain Service responsibility
+
+--------------------------------------------------
+
+📝 DOUBTS / OBSERVATIONS:
+- None. Service layer concept is clear.
+
+--------------------------------------------------
+
+✅ END-OF-DAY CHECK
+☑ Goal achieved
+☑ Confident with layered architecture
+☑ Ready to move to next day
+
+--------------------------------------------------
+
+🟢 STATUS:
+☑ Completed

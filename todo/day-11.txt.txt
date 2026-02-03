@@ -1,0 +1,50 @@
+📅 Day: Day 11
+📆 Date: 06-01-2025
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Implement DTO-based API design to separate database
+entities from API contracts and follow industry best practices.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood what DTOs are and why they are needed
+☑ Understood why controllers must not return entities
+☑ Learned difference between Request DTO and Response DTO
+☑ Understood layered architecture with DTOs
+☑ Learned where validation should be placed
+
+CODING:
+☑ Created Request DTO (UserRequestDto)
+☑ Created Response DTO (UserResponseDto)
+☑ Removed entity exposure from controllers
+☑ Implemented DTO ↔ Entity mapping in service layer
+☑ Fixed constructor order and type mismatch issues
+☑ Ensured controllers use only DTOs
+☑ Removed repository usage from controllers
+
+TESTING:
+☑ Tested POST with Request DTO
+☑ Tested GET returning Response DTO
+☑ Tested UPDATE with DTO mapping
+☑ Tested DELETE functionality
+☑ Verified no entity fields are leaked
+
+DEBUGGING & LEARNINGS:
+☑ Fixed constructor mismatch errors
+☑ Fixed Request/Response DTO confusion
+☑ Fixed dependency injection issues
+☑ Understood proper layer responsibilities
+
+NOTES:
+☑ Detailed textbook-style notes created and saved
+☑ No topics skipped
+
+END-OF-DAY CHECK:
+☑ Goal fully achieved
+☑ Clean architecture followed
+☑ API is secure and scalable
+☑ Ready to move to Day 12
+--------------------------------------

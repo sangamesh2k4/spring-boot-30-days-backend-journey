@@ -1,0 +1,39 @@
+📅 Day: Day 16
+📆 Date: 17-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Understand Spring Security fundamentals, authentication,
+authorization, and default security behavior.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why backend security is required
+☑ Learned authentication vs authorization clearly
+☑ Understood access control concept
+☑ Learned Spring Security role in backend
+☑ Understood filter-based architecture
+
+OBSERVATION:
+☑ Observed default Spring Security behavior
+☑ Understood why APIs return 401
+☑ Understood default user & password
+☑ Understood difference between 401 and 403
+
+ARCHITECTURE & CONCEPTS:
+☑ Learned security filter chain
+☑ Understood SecurityContext concept
+☑ Understood why configuration is delayed
+
+NOTES:
+☑ Deep textbook notes created and saved
+☑ Concepts clear without coding
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Concepts crystal clear
+☑ Ready to configure security
+☑ Ready for Day 17
+--------------------------------------

@@ -1,0 +1,61 @@
+📅 Day: Day 19
+📆 Date: 20-01-2026
+⏰ Study Time: ~3–4 Hours
+
+MAIN GOAL:
+Implement JWT-based authentication & authorization
+using Spring Boot + Spring Security (Stateless).
+
+-------------------------------------------------
+SETUP & CONFIGURATION
+☑ JWT dependencies added (jjwt)
+☑ JWT secret & expiration configured
+☑ Stateless session management enabled
+☑ httpBasic removed completely
+
+AUTHENTICATION (LOGIN)
+☑ UserDetailsService configured
+☑ PasswordEncoder configured
+☑ AuthenticationManager exposed as Bean
+☑ /auth/login endpoint implemented
+☑ JWT generated on successful login
+
+JWT IMPLEMENTATION
+☑ JWT contains username + roles
+☑ JWT signed with secret key
+☑ JWT expiration handled
+
+JWT FILTER
+☑ Custom OncePerRequestFilter created
+☑ Authorization header extracted
+☑ JWT validated on every request
+☑ Roles extracted from JWT
+☑ Roles converted to GrantedAuthority
+☑ SecurityContext populated manually
+
+AUTHORIZATION
+☑ Role-based access rules configured
+☑ ADMIN protected endpoints secured
+☑ USER restricted from ADMIN APIs
+☑ 401 vs 403 behavior verified
+
+TESTING
+☑ Login returns JWT
+☑ No token → 401
+☑ Invalid token → 401
+☑ USER token → admin API → 403
+☑ ADMIN token → admin API → 200 OK
+
+DEBUGGING & FIXES
+☑ Circular dependency resolved
+☑ AuthenticationManager bean issue fixed
+☑ JWT filter execution verified
+☑ Role mismatch (403) debugged
+☑ GrantedAuthority generic type issue fixed
+
+END-OF-DAY CHECK
+☑ JWT fully working
+☑ Flow understood clearly
+☑ Errors understood (not memorized)
+☑ Ready for Day 20 (JWT Hardening)
+-------------------------------------------------

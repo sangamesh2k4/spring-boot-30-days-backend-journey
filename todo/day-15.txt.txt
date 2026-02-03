@@ -1,0 +1,46 @@
+📅 Day: Day 15
+📆 Date: 16-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Understand and implement API documentation using
+Swagger / OpenAPI in Spring Boot.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why API documentation is mandatory
+☑ Learned difference between OpenAPI and Swagger
+☑ Understood how Swagger works internally
+☑ Learned how Spring scans controllers for docs
+☑ Understood role of DTOs in documentation
+
+CODING:
+☑ Added springdoc-openapi dependency
+☑ Verified Swagger UI is accessible
+☑ Added OpenAPI metadata configuration
+☑ Used @Tag to group APIs
+☑ Used @Operation to describe endpoints
+
+TESTING:
+☑ Verified APIs are visible in Swagger UI
+☑ Tested APIs using Try-it-out feature
+☑ Verified request & response schemas
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Controllers properly annotated
+☑ DTOs used for request/response
+☑ API documentation is clean and readable
+☑ Swagger reflects actual backend behavior
+
+NOTES:
+☑ Concepts clearly understood
+☑ Swagger usage clear for real projects
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Swagger concepts clear
+☑ Backend is self-documented
+☑ Ready to move to Day 16
+--------------------------------------

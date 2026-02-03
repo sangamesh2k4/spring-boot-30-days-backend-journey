@@ -1,0 +1,45 @@
+📅 Day: Day 18
+📆 Date: 19-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Understand JWT authentication deeply and
+its role in stateless backend security.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why session-based auth fails for APIs
+☑ Understood stateless authentication clearly
+☑ Learned what JWT is and why it exists
+☑ Learned JWT structure (header, payload, signature)
+☑ Understood why JWT is signed, not encrypted
+
+ARCHITECTURE:
+☑ Understood JWT authentication flow
+☑ Learned how JWT fits into Spring Security
+☑ Understood role of JWT filter
+☑ Understood SecurityContext usage
+☑ Understood JWT expiration and security risks
+
+COMPARISONS:
+☑ JWT vs HTTP Basic authentication
+☑ JWT vs Session-based authentication
+☑ Authentication vs Authorization clarified
+
+REAL-WORLD UNDERSTANDING:
+☑ Learned how JWT is used in industry
+☑ Understood what JWT does NOT solve
+☑ Cleared common JWT misconceptions
+
+NOTES:
+☑ Very detailed textbook notes created and saved
+☑ Concepts clear without implementation
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ JWT concepts crystal clear
+☑ Ready for JWT implementation
+☑ Ready to start Day 19
+--------------------------------------

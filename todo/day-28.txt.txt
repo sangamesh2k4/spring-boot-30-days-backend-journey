@@ -1,0 +1,62 @@
+📅 Day: Day 28
+📆 Date: 30-01-2026
+⏰ Time: 3 Hours
+
+🎯 MAIN GOAL
+
+Implement and validate JWT-based security testing using Spring Boot & MockMvc, ensuring correct authentication and authorization behavior.
+
+🔹 TASK BREAKDOWN
+📚 LEARNING
+
+☑ Understood why security testing is mandatory for production systems
+☑ Learned differences between unit tests and integration tests
+☑ Understood how Spring Security behaves during tests
+☑ Learned the meaning of 401 vs 403 in real Spring Security
+☑ Understood why anonymous authentication returns 403
+☑ Learned why tests must respect real database constraints
+
+🧑‍💻 CODING
+
+☑ Created UserControllerTest in test package
+☑ Configured tests with @SpringBootTest
+☑ Enabled security filters using @AutoConfigureMockMvc
+☑ Generated JWT tokens for USER and ADMIN roles
+☑ Added Authorization headers correctly in MockMvc
+☑ Tested secured endpoints using JWT-based authentication
+☑ Fixed role-based access failures
+☑ Corrected test expectations to match Spring behavior
+
+🧪 TESTING
+
+☑ Verified unauthenticated access returns 403 Forbidden
+☑ Verified USER access to user endpoint returns 200 OK
+☑ Verified USER access to admin endpoint returns 403 Forbidden
+☑ Verified ADMIN access to admin endpoint returns 200 OK
+☑ Verified database integrity during test execution
+☑ Ensured no FK constraint violations remain
+☑ All tests pass successfully
+
+🏗️ ARCHITECTURE & BEST PRACTICES
+
+☑ Tests load full application context
+☑ Security rules tested instead of bypassed
+☑ JWT pipeline validated end-to-end
+☑ Database constraints respected in tests
+☑ No hard-coded or fake security shortcuts
+☑ Tests match real production behavior
+
+🧠 DEBUGGING & INSIGHTS
+
+☑ Fixed FK constraint deletion issue
+☑ Identified anonymous authentication behavior
+☑ Learned why disabling constraints is bad practice
+☑ Understood Spring Security filter execution order
+
+✅ END-OF-DAY CHECK
+
+☑ Goal achieved
+☑ Security behavior verified
+☑ JWT authorization fully tested
+☑ Application is test-ready for CI/CD
+☑ Ready for advanced testing & production hardening

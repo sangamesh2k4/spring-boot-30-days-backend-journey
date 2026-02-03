@@ -1,0 +1,65 @@
+📅 Day: 21
+📆 Date: 23-01-2026
+⏰ Study Time: ~3+ Hours
+
+🎯 MAIN GOAL:
+JWT Authentication with Database (Production-Grade Setup)
+
+📚 LEARNING TASKS:
+☑ Understood DB-based authentication flow
+☑ Understood CustomUserDetailsService role
+☑ Understood difference between In-Memory vs DB auth
+☑ Understood JWT + Spring Security integration
+☑ Understood common JWT & Security errors (403, 401, 500)
+
+🧑‍💻 CODING TASKS:
+☑ Removed In-Memory authentication
+☑ Created AuthUser & Role entities
+☑ Implemented AuthUserRepository
+☑ Implemented CustomUserDetailsService
+☑ Fixed JwtUtil method signatures
+☑ Fixed AuthController token generation logic
+☑ Cleaned circular dependencies
+☑ Application compiled successfully
+☑ Application started without errors
+
+🧪 TESTING:
+☑ Login API tested successfully
+☑ Access Token generated
+☑ Refresh Token generated
+☑ Admin API tested with token
+☑ Unauthorized access blocked
+☑ Role-based access verified
+
+🗄 DATABASE:
+☑ Auth tables created (auth_users, roles, mapping table)
+☑ Admin user verified in DB
+☑ Roles mapped correctly (ROLE_ADMIN)
+☑ Password encoded & matched
+☑ DB-based login verified
+
+🧠 DEBUGGING & FIXES:
+☑ Fixed 403 at /auth/login
+☑ Fixed SecurityConfig misconfiguration
+☑ Fixed JwtUtil signature mismatch
+☑ Fixed UserDetailsService issues
+☑ Fixed StackOverflow & circular reference errors
+☑ Identified root cause instead of patching blindly
+
+📝 NOTES:
+☑ JWT flow documented
+☑ DB auth flow clearly understood
+☑ Real-world security pitfalls noted
+☑ Best practices learned
+
+✅ END-OF-DAY CHECK:
+☑ Goal achieved
+☑ No critical bugs pending
+☑ DB-based JWT auth fully working
+☑ Ready to move to next day
+
+❓ DOUBTS / FOLLOW-UPS:
+– None (core issues resolved)
+
+🔜 NEXT DAY PREVIEW:
+Day-22: Refresh Token Rotation, Logout Hardening & Production Security

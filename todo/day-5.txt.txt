@@ -1,0 +1,64 @@
+📅 Day: 5
+📆 Date: 2-12-2025
+🗓️ Weekday: Friday
+⏰ Time: 2:00 PM – 5:00 PM
+
+--------------------------------------------------
+
+🎯 MAIN GOAL:
+Create and run the first Spring Boot application and build the first REST API.
+
+--------------------------------------------------
+
+📘 TASK BREAKDOWN
+
+🔹 Learning:
+☑ Understood what a Spring Boot application is
+☑ Understood how Spring Boot application starts
+☑ Understood @SpringBootApplication
+☑ Understood project structure
+☑ Understood role of embedded Tomcat
+
+--------------------------------------------------
+
+🔹 Coding:
+☑ Spring Boot project created using Spring Initializr
+☑ Project opened in IntelliJ IDEA
+☑ Application run successfully
+☑ HelloController created
+☑ First GET API (/hello) created
+☑ API tested in browser (localhost:8080/hello)
+
+--------------------------------------------------
+
+🔹 Notes:
+☑ Day 5 notes written
+☑ Startup flow noted
+☑ REST controller explanation noted
+☑ Request–response flow noted
+
+--------------------------------------------------
+
+🧠 SELF-TEST (Without Notes):
+☑ Can explain how Spring Boot app starts
+☑ Can explain @RestController
+☑ Can explain @GetMapping
+☑ Can explain embedded server
+☑ Can explain request–response flow
+
+--------------------------------------------------
+
+📝 DOUBTS / OBSERVATIONS:
+- None. First Spring Boot API executed successfully.
+
+--------------------------------------------------
+
+✅ END-OF-DAY CHECK
+☑ Goal achieved
+☑ Confident with today’s learning
+☑ Ready to move to Day 6
+
+--------------------------------------------------
+
+🟢 STATUS:
+☑ Completed

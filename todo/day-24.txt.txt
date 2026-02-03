@@ -1,0 +1,54 @@
+📅 Day: Day 24
+📆 Date: 25-01-2026
+⏰ Time: 2 Hour
+
+MAIN GOAL:
+Understand production-grade backend architecture
+by introducing Redis-based distributed design and
+clearly separating Database vs Redis responsibilities.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why in-memory solutions fail in production
+☑ Learned how load balancers break local state
+☑ Understood why Redis is required in distributed systems
+☑ Learned Redis vs Database responsibility split
+☑ Understood stateless backend design
+☑ Learned how JWT remains stateless in production
+☑ Understood why access tokens are never stored
+☑ Learned refresh token vs access token roles clearly
+
+REDIS & SECURITY CONCEPTS:
+☑ Understood Redis-based rate limiting concept
+☑ Learned Redis sliding window strategy
+☑ Understood Redis token blacklist concept
+☑ Learned secure logout with Redis
+☑ Understood token revocation flow
+☑ Learned why TTL is critical in Redis design
+
+ARCHITECTURE & FLOW:
+☑ Understood complete request lifecycle
+☑ Learned filter-level security placement
+☑ Understood where Redis fits in filter chain
+☑ Learned hybrid Redis + DB architecture
+☑ Understood multi-instance backend behavior
+
+REAL-WORLD THINKING:
+☑ Understood production failure scenarios
+☑ Learned why “works locally” fails on cloud
+☑ Learned how real companies scale security
+☑ Improved system-level thinking
+
+NOTES:
+☑ Redis vs DB responsibilities crystal clear
+☑ JWT + Redis + DB flow fully understood
+☑ Logout hardening concept mastered
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Production architecture understood
+☑ Security design stable
+☑ Ready for API Gateway & observability (Day 25)
+--------------------------------------

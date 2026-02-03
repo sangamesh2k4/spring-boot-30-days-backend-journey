@@ -1,0 +1,48 @@
+📅 Day: Day 29
+📆 Date: 02-02-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Master professional Service & Repository
+testing in Spring Boot applications.
+
+--------------------------------------
+TASK BREAKDOWN
+
+THEORY:
+☑ Understood testing pyramid
+☑ Difference between unit & integration tests
+☑ Why repositories must use real DB
+☑ Why pagination & sorting require testing
+
+SERVICE TESTING:
+☑ Created UserServiceTest
+☑ Mocked repository using Mockito
+☑ Tested success scenarios
+☑ Tested failure scenarios
+☑ Verified repository interactions
+
+REPOSITORY TESTING:
+☑ Used @DataJpaTest
+☑ Tested save & find operations
+☑ Tested foreign key constraints
+☑ Understood cascade & integrity errors
+
+PAGINATION & SORTING:
+☑ Tested pageable queries
+☑ Verified total pages & elements
+☑ Tested DB-level sorting
+☑ Tested pagination + sorting combined
+
+BEST PRACTICES:
+☑ No mocks for repositories
+☑ Fast isolated tests
+☑ Clean test database usage
+☑ Production-grade structure
+
+END-OF-DAY CHECK:
+☑ Tests pass consistently
+☑ Business logic verified
+☑ DB behavior validated
+☑ Ready for performance & CI topics
+--------------------------------------

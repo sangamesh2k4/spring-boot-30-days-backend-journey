@@ -1,0 +1,52 @@
+📅 Day: Day 17
+📆 Date: __________
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Configure Spring Security safely to control
+public and protected APIs using roles.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why security configuration is required
+☑ Learned what SecurityFilterChain is
+☑ Understood HttpSecurity and filter chain
+☑ Learned role-based authorization
+☑ Understood why CSRF is disabled for APIs
+
+CODING:
+☑ Created SecurityConfig class
+☑ Configured SecurityFilterChain bean
+☑ Disabled CSRF safely
+☑ Allowed public endpoints (Swagger, H2)
+☑ Secured user APIs
+☑ Secured admin APIs with ROLE_ADMIN
+☑ Created custom in-memory users
+☑ Added PasswordEncoder (BCrypt)
+
+TESTING:
+☑ Verified Swagger access without auth
+☑ Tested USER access to user APIs
+☑ Verified USER gets 403 for admin APIs
+☑ Tested ADMIN access to admin APIs
+☑ Verified correct 401 vs 403 behavior
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Controllers kept free of security logic
+☑ Security centralized in config
+☑ Roles explicitly defined
+☑ Default user replaced
+☑ No endpoints accidentally public
+
+NOTES:
+☑ Deep concepts understood
+☑ Security behavior verified practically
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Security configuration stable
+☑ Role-based access working
+☑ Ready for JWT authentication (Day 18)
+--------------------------------------

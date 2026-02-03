@@ -1,0 +1,21 @@
+📅 Day: Setup Day
+📆 Date: 19-12-2025
+⏰ Time: 2:00 PM – 5:00 PM
+
+MAIN GOAL:
+- Complete learning system setup
+
+TASK BREAKDOWN:
+Learning:
+☑ Folder structure understood
+
+Coding:
+☑ IntelliJ project created
+
+Notes:
+☑ Setup notes written
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Ready to move next day
+☐ Doubts (if any):

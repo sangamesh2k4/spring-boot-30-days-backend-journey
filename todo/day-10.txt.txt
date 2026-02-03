@@ -1,0 +1,48 @@
+📅 Day: Day 10
+📆 Date: 05-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Convert basic CRUD APIs into professional REST APIs using
+ResponseEntity, proper HTTP status codes, exception handling,
+and validation.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood HTTP status codes (200, 201, 204, 400, 404, 500)
+☑ Understood why returning null is bad
+☑ Learned purpose of ResponseEntity
+☑ Understood global exception handling
+☑ Understood validation flow
+
+CODING:
+☑ Updated controller methods to return ResponseEntity
+☑ Implemented correct status codes for CRUD
+☑ Created custom exception (UserNotFoundException)
+☑ Added GlobalExceptionHandler with @RestControllerAdvice
+☑ Added validation annotations to entity
+☑ Used @Valid in controller methods
+
+TESTING:
+☑ Tested valid requests in Postman
+☑ Tested invalid ID → received 404
+☑ Tested invalid input → received 400
+☑ Verified DELETE returns 204 No Content
+
+DEBUGGING LEARNINGS:
+☑ Fixed incompatible return type errors
+☑ Learned ResponseEntity wrapping rules
+☑ Understood request vs response responsibility
+
+NOTES:
+☑ Detailed notes created in Word file
+☑ Concepts clearly understood without skipping
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ APIs follow REST standards
+☑ Backend is professional-grade
+☑ Ready to move to Day 11
+--------------------------------------

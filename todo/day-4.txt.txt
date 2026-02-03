@@ -1,0 +1,57 @@
+📅 Day: Wednesday
+📆 Date: 24-12-2025
+⏰ Time: 2:00 PM – 5:00 PM
+
+
+🎯 MAIN GOAL:
+Understand the difference between Spring Framework and Spring Boot and prepare for Spring Boot coding.
+
+----------------------------------
+
+📘 TASK BREAKDOWN
+
+🔹 Learning:
+☑ Why Spring Framework was configuration-heavy
+☑ Why Spring Boot was created
+☑ Auto-configuration concept understood
+☑ Starter dependencies concept understood
+☑ Embedded server concept understood
+☑ Spring vs Spring Boot comparison clear
+
+🔹 Coding:
+☐ Code written
+☐ Application runs successfully
+☐ Tested (Browser / Postman)
+
+(Note: No coding planned for Day 4)
+
+🔹 Notes:
+☑ Notes written for Spring vs Spring Boot
+☑ Key definitions refined
+☑ Comparison table noted
+
+----------------------------------
+
+🧠 SELF-TEST (without notes):
+☑ Can explain why Spring Boot exists
+☑ Can explain auto-configuration
+☑ Can explain starter dependencies
+☑ Can explain embedded server
+☑ Can explain difference between Spring and Spring Boot
+
+----------------------------------
+
+📝 DOUBTS / OBSERVATIONS:
+- Initially confused Spring vs Spring Boot, corrected after explanation.
+
+----------------------------------
+
+✅ END-OF-DAY CHECK
+☑ Goal achieved
+☑ Confident with today’s topic
+☑ Ready to move to next day
+
+----------------------------------
+
+🟢 STATUS:
+☑ Completed

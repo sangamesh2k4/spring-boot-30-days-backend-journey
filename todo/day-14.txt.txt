@@ -1,0 +1,48 @@
+📅 Day: Day 14
+📆 Date: 10-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Implement global exception handling to build
+robust, predictable, and professional REST APIs.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood what exceptions are in backend systems
+☑ Learned problems with local try-catch
+☑ Understood global exception handling concept
+☑ Learned difference between ControllerAdvice and RestControllerAdvice
+☑ Understood why RuntimeException is preferred
+
+CODING:
+☑ Created custom business exception (UserNotFoundException)
+☑ Threw exceptions from service layer
+☑ Created ErrorResponse DTO
+☑ Implemented GlobalExceptionHandler
+☑ Mapped business exceptions to HTTP status codes
+☑ Implemented validation exception handling
+
+TESTING:
+☑ Tested business exception (404 Not Found)
+☑ Tested validation errors (400 Bad Request)
+☑ Verified consistent error response structure
+☑ Confirmed frontend-friendly error messages
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Controllers kept clean
+☑ Business logic in service layer
+☑ Centralized error handling
+☑ No stack traces exposed to clients
+
+NOTES:
+☑ Textbook-style notes created and saved
+☑ No topics skipped
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ APIs fail gracefully
+☑ Error handling is professional-grade
+☑ Ready to move to Day 15
+--------------------------------------

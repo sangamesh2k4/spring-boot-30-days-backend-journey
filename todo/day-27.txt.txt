@@ -1,0 +1,83 @@
+📅 Day: Day-27
+📆 Date: 28-01-2026
+⏰ Time: 3 Hours
+
+🎯 MAIN GOAL
+
+Improve performance, visibility, and production readiness of the Spring Boot demo application using Redis caching and Spring Actuator — without breaking security.
+
+--------------------------------------
+✅ TASK BREAKDOWN
+--------------------------------------
+🧠 LEARNING
+
+☑ Understood why performance becomes a bottleneck in real backends
+☑ Learned what caching actually is (DB vs Cache vs Redis roles)
+☑ Understood Spring Cache Abstraction and why it exists
+☑ Learned cache lifecycle (MISS → HIT → EVICT)
+☑ Understood why eviction is more important than caching
+☑ Learned what observability means (logs, metrics, health)
+☑ Understood why Actuator is mandatory in production systems
+
+💻 CODING – CACHING
+
+☑ Added spring-boot-starter-cache dependency
+☑ Enabled caching using @EnableCaching
+☑ Created Redis cache configuration with TTL
+☑ Implemented caching for GET all users
+☑ Implemented caching for GET user by ID
+☑ Ensured caching exists only in Service layer
+☑ Prevented caching of security-related logic
+☑ Verified Redis keys created for cached data
+
+🧹 CODING – CACHE EVICTION
+
+☑ Implemented cache eviction on create user
+☑ Implemented cache eviction on update user
+☑ Implemented cache eviction on delete user
+☑ Ensured both list cache and single-entity cache are cleared
+☑ Avoided stale data scenarios
+
+📊 CODING – OBSERVABILITY
+
+☑ Added spring-boot-starter-actuator dependency
+☑ Configured exposed actuator endpoints safely
+☑ Tested /actuator/health endpoint
+☑ Verified DB and Redis health status
+☑ Tested /actuator/metrics endpoint
+☑ Inspected HTTP request metrics
+☑ Secured actuator endpoints with role-based access
+
+🧪 TESTING
+
+☑ Verified first API call hits DB
+☑ Verified second API call hits Redis cache
+☑ Verified Redis keys using redis-cli
+☑ Confirmed cache eviction after data mutation
+☑ Verified Actuator endpoints respond correctly
+☑ Confirmed non-admin users cannot access Actuator
+
+🏗️ ARCHITECTURE & BEST PRACTICES
+
+☑ Controllers kept thin and free of caching logic
+☑ Services contain caching annotations
+☑ Repositories remain pure and uncached
+☑ Redis used for performance, not security decisions
+☑ TTL used to prevent stale cache data
+☑ Observability separated from business logic
+
+📝 NOTES
+
+☑ Clear mental model of DB vs Redis cache
+☑ Understood why security must never be cached
+☑ Learned production-grade caching discipline
+☑ Learned how real systems are monitored and debugged
+
+✅ END-OF-DAY CHECK
+
+☑ Goal achieved
+☑ Application faster and observable
+☑ Redis used correctly
+☑ No security regression
+☑ Demo app now production-ready
+☑ Ready to move to Day-28 (Testing & QA)

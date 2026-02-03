@@ -1,0 +1,24 @@
+📅 Day:
+📆 Date:
+⏰ Time: 2:00 PM – 5:00 PM
+
+MAIN GOAL:
+-
+
+TASK BREAKDOWN:
+Learning:
+☐ Topic understood
+☐ Key points noted
+
+Coding:
+☐ Code written
+☐ Application runs
+☐ Tested (Browser/Postman)
+
+Notes:
+☐ Notes updated
+
+END-OF-DAY CHECK:
+☐ Goal achieved
+☐ Ready to move next day
+☐ Doubts (if any):

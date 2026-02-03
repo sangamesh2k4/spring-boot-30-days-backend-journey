@@ -1,0 +1,46 @@
+📅 Day: 7
+📆 Date: 29/12/2025
+🗓️ Weekday: Monday
+⏰ Time: 2:00 PM – 5:00 PM
+
+--------------------------------------------------
+
+🎯 MAIN GOAL:
+Create dynamic GET APIs using PathVariable and RequestParam.
+
+--------------------------------------------------
+
+📘 TASK BREAKDOWN
+
+🔹 Learning:
+☑ Understood PathVariable concept
+☑ Understood RequestParam concept
+☑ Understood difference between PathVariable & RequestParam
+☑ Understood when to use each
+
+--------------------------------------------------
+
+🔹 Coding:
+☑ PathVariable API created and tested
+☑ RequestParam API created and tested
+☑ Combined PathVariable + RequestParam API created
+☑ Optional RequestParams implemented
+☑ Multiple filters implemented
+
+--------------------------------------------------
+
+🔹 Notes:
+☑ Notes written for PathVariable
+☑ Notes written for RequestParam
+☑ Rules and examples noted
+
+--------------------------------------------------
+
+🧠 SELF-TEST (Without Notes):
+☑ Can explain PathVariable usage
+☑ Can explain RequestParam usage
+☑ Can design real-world REST URLs
+
+--------------------------------------------------
+
+📝 DOUBTS / OBS

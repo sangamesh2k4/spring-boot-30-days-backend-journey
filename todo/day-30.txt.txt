@@ -1,0 +1,52 @@
+📅 Day: Day 30
+📆 Date: 03-02-2026
+⏰ Time: 3–4 Hours
+
+MAIN GOAL:
+Build confidence in production-grade backend testing by validating
+Security, Reliability, and Performance behavior using Spring Boot tests.
+
+--------------------------------------------------
+PHASE 1: SECURITY TESTING 🛡️
+
+☑ Understood why security must be tested separately from controllers
+☑ Learned @WithMockUser vs real JWT-based testing
+☑ Clearly differentiated HTTP 401 vs 403 in test scenarios
+☑ Verified USER cannot access ADMIN endpoints
+☑ Verified ADMIN can access ADMIN endpoints
+☑ Verified unauthenticated users get correct status codes
+☑ Implemented role-based MockMvc tests
+☑ Confirmed security configuration matches expectations
+
+--------------------------------------------------
+PHASE 2: RELIABILITY & EXCEPTION HANDLING 🚨
+
+☑ Understood why GlobalExceptionHandler is required
+☑ Differentiated 404 (business error) vs 500 (system failure)
+☑ Created custom exceptions (ResourceNotFoundException)
+☑ Centralized exception handling using @ControllerAdvice
+☑ Returned consistent JSON error responses
+☑ Wrote MockMvc tests for error scenarios
+☑ Prevented stack traces leaking to clients
+
+--------------------------------------------------
+PHASE 3: PERFORMANCE & CACHING ⚡
+
+☑ Understood why caching belongs in the Service layer
+☑ Enabled caching using @EnableCaching
+☑ Implemented @Cacheable for read operations
+☑ Implemented @CacheEvict for write/update/delete operations
+☑ Verified cache hits using Mockito.verify()
+☑ Ensured database is not called repeatedly
+☑ Wrote performance regression tests
+☑ Confirmed response time stability
+
+--------------------------------------------------
+END-OF-DAY CHECKLIST
+
+☑ Security behavior verified
+☑ Exception handling production-ready
+☑ Caching logic validated
+☑ Performance regressions prevented
+☑ Day-30 completed successfully
+☑ 30-Day Backend Plan FINISHED 🎉

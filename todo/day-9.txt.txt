@@ -1,0 +1,52 @@
+📅 Day: Day 9
+📆 Date: 03-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Implement complete CRUD in Spring Boot using Controller, Service, Repository, JPA, and H2.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood layered architecture (Controller, Service, Repository)
+☑ Understood JPA & Entity mapping
+☑ Learned purpose of Repository layer
+☑ Understood CRUD flow end-to-end
+
+CODING:
+☑ Entity created with @Entity and @Table
+☑ Repository created using JpaRepository
+☑ Service layer implemented
+☑ Controller APIs created
+☑ H2 database configured
+☑ CRUD APIs implemented:
+   - POST (Create)
+   - GET (Read)
+   - PUT (Update)
+   - DELETE (Delete)
+
+TESTING:
+☑ Postman setup understood
+☑ POST tested successfully
+☑ GET tested successfully
+☑ PUT tested successfully
+☑ DELETE tested successfully
+☑ Verified data in H2 console
+
+DEBUGGING LEARNINGS:
+☑ Fixed 404 errors (URL & mapping issues)
+☑ Fixed 400 errors (Content-Type & JSON body)
+☑ Understood empty response issue (null return)
+☑ Learned importance of request correctness
+
+NOTES:
+☑ Notes updated in Word file
+☑ Key learnings documented
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ CRUD fully working
+☑ Ready to move to Day 10
+☑ Confidence level: HIGH
+--------------------------------------

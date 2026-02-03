@@ -1,0 +1,80 @@
+📅 Day: 20
+📆 Date: 21-01-2026
+⏰ Study Time: 3–4 Hours
+
+MAIN GOAL:
+Implement production-grade JWT security with
+Access Tokens, Refresh Tokens, Logout, and proper
+401/403 API responses.
+
+--------------------------------------------------
+STEP 1 — JWT HARDENING CONCEPTS
+☑ Difference between Access Token & Refresh Token
+☑ Why short-lived access tokens are required
+☑ Why refresh tokens must be revocable
+☑ Why logout is different in JWT systems
+
+--------------------------------------------------
+STEP 2 — TOKEN STRATEGY SETUP
+☑ Access token expiration configured
+☑ Refresh token expiration configured
+☑ JWT contains roles
+☑ Refresh token does NOT contain roles
+
+--------------------------------------------------
+STEP 3 — REFRESH TOKEN IMPLEMENTATION
+☑ RefreshToken entity created
+☑ RefreshTokenRepository created
+☑ RefreshTokenService implemented
+☑ Refresh token rotation enabled
+☑ Refresh token stored in database
+
+--------------------------------------------------
+STEP 4 — LOGIN FLOW UPDATE
+☑ Login returns BOTH access & refresh tokens
+☑ Access token short-lived
+☑ Refresh token long-lived
+☑ Response DTO used (not raw string)
+
+--------------------------------------------------
+STEP 5 — REFRESH ENDPOINT
+☑ /auth/refresh endpoint created
+☑ Refresh token verified
+☑ Expired refresh token rejected
+☑ New access token generated successfully
+
+--------------------------------------------------
+STEP 6 — LOGOUT IMPLEMENTATION
+☑ /auth/logout endpoint created
+☑ Refresh token invalidated
+☑ Silent login blocked after logout
+☑ Stateless logout confirmed
+
+--------------------------------------------------
+STEP 7 — SECURITY ERROR HANDLING
+☑ Custom AuthenticationEntryPoint (401)
+☑ Custom AccessDeniedHandler (403)
+☑ JSON responses returned
+☑ No HTML / Whitelabel error page
+
+--------------------------------------------------
+STEP 8 — TESTING (MANDATORY)
+☑ Login returns access + refresh token
+☑ Access token authorizes protected API
+☑ No token → 401 JSON
+☑ Invalid token → 401 JSON
+☑ Wrong role → 403 JSON
+☑ Refresh token generates new access token
+☑ Logout invalidates refresh token
+
+--------------------------------------------------
+END-OF-DAY CHECK
+☑ Day 20 goals achieved
+☑ JWT flow clearly understood
+☑ Errors understood & fixed
+☑ Ready for Day 21
+
+--------------------------------------------------
+NOTES / DOUBTS (if any):
+_______________________________________________
+_______________________________________________

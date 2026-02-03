@@ -1,0 +1,99 @@
+📅 Day: Day 26
+📆 Date: 27-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+
+Implement production-grade Refresh Token Rotation with Reuse Detection using Redis in a Spring Boot WebFlux application.
+
+TASK BREAKDOWN
+LEARNING:
+
+☑ Understood why long-lived refresh tokens are a security risk
+☑ Learned the concept of Refresh Token Rotation
+☑ Understood token theft and replay attacks
+☑ Learned why refresh tokens must be single-use
+☑ Understood Reuse Detection as a security countermeasure
+☑ Learned the Tombstone Pattern and why revoked tokens are marked, not deleted
+☑ Understood Redis TTL behavior and why short TTL is used for tombstones
+☑ Learned how Redis acts as a distributed security memory
+
+ARCHITECTURE & DESIGN:
+
+☑ Migrated refresh token storage from SQL to Redis
+☑ Designed Redis key schema for active and revoked tokens
+☑ Implemented Redis TTL-based expiration strategy
+☑ Understood why Redis is preferred over DB for token security
+☑ Used Redis as a centralized state store for distributed systems
+
+REACTIVE & WEBFLUX CONCEPTS:
+
+☑ Understood why blocking operations break WebFlux
+☑ Learned difference between Netty event loop and worker threads
+☑ Identified why JPA cannot be called directly inside reactive flow
+☑ Used Mono.fromCallable() to wrap blocking logic
+☑ Used Schedulers.boundedElastic() to offload blocking tasks safely
+
+CODING:
+
+☑ Implemented Redis-based Refresh Token Service
+☑ Implemented Refresh Token Rotation logic
+☑ Implemented token revocation using tombstone entries
+☑ Implemented reuse detection logic
+☑ Implemented global logout on reuse detection
+☑ Integrated Redis logic with JWT generation
+☑ Ensured access token remains stateless
+☑ Ensured refresh token remains stateful
+
+ERROR HANDLING & SECURITY:
+
+☑ Created custom security exceptions for token misuse
+☑ Used onErrorResume() for graceful reactive error handling
+☑ Prevented server crashes (500 errors) on security violations
+☑ Returned correct HTTP responses (401 / 403)
+☑ Ensured reused refresh tokens immediately invalidate all sessions
+
+TESTING & DEBUGGING:
+
+☑ Tested refresh token rotation flow
+☑ Verified old refresh token cannot be reused
+☑ Verified reuse detection triggers global logout
+☑ Verified new refresh token works correctly
+☑ Debugged Redis state using CLI commands
+☑ Verified TTL expiration behavior
+☑ Confirmed Redis keys change on every refresh
+
+REDIS OPERATIONS:
+
+☑ Used KEYS * to inspect Redis state
+☑ Used GET refresh:{UUID} to verify token values
+☑ Used TTL refresh:{UUID} to validate expiration
+☑ Used DEL for manual cleanup during testing
+☑ Used FLUSHALL safely in development
+
+ARCHITECTURE & BEST PRACTICES:
+
+☑ Kept controllers thin and logic-free
+☑ Centralized security logic in services
+☑ Avoided blocking calls on Netty threads
+☑ Avoided long-term storage of revoked tokens
+☑ Designed system for horizontal scalability
+☑ Implemented security logic suitable for production
+
+NOTES & UNDERSTANDING:
+
+☑ Clear understanding of refresh token lifecycle
+☑ Clear understanding of replay attack prevention
+☑ Clear understanding of Redis TTL strategy
+☑ Clear understanding of reactive + blocking coexistence
+☑ Able to explain full security flow end-to-end
+
+END-OF-DAY CHECK:
+
+☑ Goal achieved
+☑ Refresh Token Rotation implemented
+☑ Reuse Detection working
+☑ Redis integration stable
+☑ Reactive flow preserved
+☑ Security hardened to production standards
+☑ Ready for next advanced security topic

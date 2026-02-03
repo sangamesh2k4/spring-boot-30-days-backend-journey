@@ -1,0 +1,52 @@
+📅 Day: Tuesday
+📆 Date: 23-12-2025
+⏰ Time: 2:00 PM – 5:00 PM
+
+🎯 MAIN GOAL: SPRING FRAMEWORK BASICS (IOC & DI)
+
+☑ Understand how Spring manages objects
+☑ Understand IOC & Dependency Injection clearly
+
+📘 TASK BREAKDOWN
+Learning:
+
+☑ Topic understood
+☑ Key points noted
+
+Topics covered:
+
+Spring Framework purpose
+
+IOC (Inversion of Control)
+
+Dependency & Dependency Injection
+
+Constructor / Field / Setter Injection
+
+Why constructor injection is preferred
+
+Spring Container & Beans
+
+Stereotype annotations
+
+Component scanning
+
+Coding:
+
+☐ Code written
+☐ Application runs
+☐ Tested (Browser/Postman)
+
+📌 (Expected — Day 3 is concept-focused, coding starts later)
+
+Notes:
+
+☑ Notes updated
+☑ Definitions refined
+☑ IOC–DI flow diagram written
+
+✅ END-OF-DAY CHECK
+
+☑ Goal achieved
+☑ Ready to move next day
+☐ Doubts (if any): None / Minor clarification resolved during discussion

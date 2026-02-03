@@ -1,0 +1,51 @@
+📅 Day: Day 23
+📆 Date: 24-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Protect APIs from abuse using Rate Limiting
+and understand how request throttling works
+at filter level.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why rate limiting is required
+☑ Learned difference between auth & abuse protection
+☑ Understood why filters are used for rate limiting
+☑ Learned sliding window algorithm
+☑ Understood HTTP 429 status code
+☑ Learned real-world attack scenarios
+
+CODING:
+☑ Designed RateLimitFilter
+☑ Used OncePerRequestFilter correctly
+☑ Implemented IP-based rate limiting
+☑ Added endpoint-specific limits
+☑ Integrated filter into security chain
+
+TESTING:
+☑ Tested rapid login requests
+☑ Verified blocking after limit exceeded
+☑ Verified auto-reset after time window
+☑ Confirmed normal APIs unaffected
+☑ Verified correct 429 responses
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Rate limiting placed before JWT logic
+☑ Business logic kept clean
+☑ No controller pollution
+☑ Fail-fast security approach used
+
+NOTES:
+☑ Sliding window concept clear
+☑ Filter execution flow understood
+☑ Production limitations identified
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Rate limiting working correctly
+☑ Abuse protection active
+☑ Ready for advanced production hardening
+--------------------------------------

@@ -1,0 +1,70 @@
+📅 Day: Day 22
+📆 Date: 23-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Implement production-grade JWT authentication
+using Refresh Tokens, Rotation, Replay Protection,
+and Hardened Logout.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why basic JWT is not enough
+☑ Learned Access Token vs Refresh Token clearly
+☑ Understood security vs UX trade-off
+☑ Learned refresh token rotation concept
+☑ Understood replay attacks and prevention
+☑ Learned logout hardening (kill switch)
+☑ Understood why refresh tokens must be stored in DB
+☑ Learned why manual DB inserts are bad practice
+☑ Understood data seeding concept
+
+CODING:
+☑ Configured file-based H2 database (persistent)
+☑ Created RefreshToken entity
+☑ Created RefreshTokenRepository
+☑ Implemented RefreshTokenService
+☑ Implemented refresh token rotation logic
+☑ Implemented revoke logic for old tokens
+☑ Implemented logout API (delete refresh tokens)
+☑ Implemented DataInitializer (Seeder)
+☑ Ensured BCrypt password encoding everywhere
+☑ Integrated refresh logic into AuthController
+
+TESTING:
+☑ Login returns access + refresh token
+☑ Access protected APIs using access token
+☑ Refresh token generates new access token
+☑ Old refresh token reuse blocked
+☑ Verified revoked tokens in database
+☑ Logout deletes all refresh tokens
+☑ Refresh after logout blocked
+☑ Verified authentication uses users table
+☑ Verified DB persistence across restarts
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Authentication separated from business logic
+☑ Stateless access tokens
+☑ Stateful refresh tokens
+☑ Replay protection enabled
+☑ Secure logout implemented
+☑ No manual password insertion
+☑ Seeder replaces DB console usage
+☑ Production-ready auth flow achieved
+
+NOTES:
+☑ JWT flow deeply understood
+☑ Security behavior verified practically
+☑ Real-world edge cases handled
+☑ Errors debugged and fixed properly
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ JWT security hardened
+☑ Refresh rotation working
+☑ Logout kill-switch verified
+☑ Ready for advanced security topics (Day 23)
+--------------------------------------
+===========

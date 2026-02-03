@@ -1,0 +1,61 @@
+📅 Day: 6
+📆 Date:27-12-12025
+🗓️ Weekday: Saturday
+⏰ Time: 2:00 PM – 5:00 PM
+
+--------------------------------------------------
+
+🎯 MAIN GOAL:
+Understand application.properties, configure the application, and create multiple clean GET APIs.
+
+--------------------------------------------------
+
+📘 TASK BREAKDOWN
+
+🔹 Learning:
+☑ Understood what application.properties is
+☑ Understood why configuration should not be in code
+☑ Understood server.port configuration
+☑ Understood @RequestMapping usage
+☑ Understood difference between @RequestMapping and @GetMapping
+
+--------------------------------------------------
+
+🔹 Coding:
+☑ Server port changed successfully
+☑ Application restarted and verified
+☑ Multiple GET APIs created
+☑ Class-level @RequestMapping used
+☑ APIs tested in browser/Postman
+
+--------------------------------------------------
+
+🔹 Notes:
+☑ Notes written for application.properties
+☑ Notes written for URL mapping
+☑ Examples noted for clean API structure
+
+--------------------------------------------------
+
+🧠 SELF-TEST (Without Notes):
+☑ Can explain application.properties
+☑ Can explain why restart is needed
+☑ Can explain @RequestMapping vs @GetMapping
+☑ Can explain clean URL structure
+
+--------------------------------------------------
+
+📝 DOUBTS / OBSERVATIONS:
+- Initially confused context-path vs controller mapping, now clear.
+
+--------------------------------------------------
+
+✅ END-OF-DAY CHECK
+☑ Goal achieved
+☑ Confident with today’s concepts
+☑ Ready to move to next day
+
+--------------------------------------------------
+
+🟢 STATUS:
+☑ Completed

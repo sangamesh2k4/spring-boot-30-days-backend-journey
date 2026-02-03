@@ -1,0 +1,48 @@
+📅 Day: Day 13
+📆 Date: 09-01-2026
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Build flexible searching and filtering APIs using
+optional query parameters and JPA Specifications.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood difference between search and filter
+☑ Learned optional query parameters
+☑ Understood derived queries and their limitations
+☑ Learned why Specifications are needed
+☑ Understood dynamic query building
+
+CODING:
+☑ Implemented simple search using derived queries
+☑ Added optional query parameters in controller
+☑ Extended repository with JpaSpecificationExecutor
+☑ Created Specification class
+☑ Implemented advanced filtering in service layer
+☑ Kept controller thin and clean
+
+TESTING:
+☑ Tested search with single parameter
+☑ Tested search with multiple parameters
+☑ Tested no-parameter case
+☑ Verified dynamic behavior
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Controller does not access repository
+☑ Service handles business logic
+☑ Repository handles DB access only
+☑ Dynamic queries handled via Specifications
+
+NOTES:
+☑ Textbook-style notes created and saved
+☑ No topics skipped
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Search & filtering APIs working
+☑ Code is scalable and maintainable
+☑ Ready to move to Day 14
+--------------------------------------

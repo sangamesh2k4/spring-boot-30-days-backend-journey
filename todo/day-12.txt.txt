@@ -1,0 +1,52 @@
+📅 Day: Day 12
+📆 Date:08-01-2025
+⏰ Time: 3 Hours
+
+MAIN GOAL:
+Implement scalable pagination and sorting in Spring Boot
+and return clean, custom pagination responses.
+
+--------------------------------------
+TASK BREAKDOWN
+
+LEARNING:
+☑ Understood why pagination is required in real-world APIs
+☑ Learned core pagination classes:
+   - Pageable
+   - Page
+   - PageRequest
+   - Sort
+☑ Understood difference between Page and List
+☑ Learned why Page should not be exposed directly
+
+CODING:
+☑ Implemented pagination using Pageable in controller
+☑ Implemented Page handling in service layer
+☑ Added sorting support using query parameters
+☑ Created custom pagination response DTO (PageResponseDto)
+☑ Mapped Page<Entity> → PageResponseDto<DTO>
+☑ Ensured pagination logic handled at database level
+
+TESTING:
+☑ Tested pagination with page & size parameters
+☑ Tested sorting with asc/desc order
+☑ Verified response contains pagination metadata
+☑ Confirmed performance-friendly API behavior
+
+ARCHITECTURE & BEST PRACTICES:
+☑ Controller kept thin
+☑ Service handled business & mapping logic
+☑ Repository used only for DB access
+☑ Framework internals not exposed to API consumers
+
+NOTES:
+☑ Pagination concepts clearly understood
+☑ Core classes usage documented
+☑ No topics skipped
+
+END-OF-DAY CHECK:
+☑ Goal achieved
+☑ Pagination working correctly
+☑ Custom response DTO implemented
+☑ Ready to move to Day 13
+--------------------------------------
